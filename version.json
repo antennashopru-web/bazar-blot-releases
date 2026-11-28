@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.4",
-  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-2.4.apk",
-  "sha256": "aa5a32965f5ef2fccfaff967483f5df6853251a6b6119ddbfa641ab29dd6b006",
-  "notes": "В онлайне «Следующую раздачу» начинают по очереди — тот, кто сдаёт. Плюс исправления 2.3: капот, сила ботов, подтверждение выхода из комнаты, чат, значок «Идёт игра» в шторке."
+  "versionCode": 10,
+  "versionName": "2.5",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-2.5.apk",
+  "sha256": "794dfad7f3a53d72f98c9c6fc454b790eaa859532d3fb0689b80be67a3c1ab80",
+  "notes": "Если взятку берёт партнёр, а нужной масти нет, можно класть любую карту — теперь всегда, переключатель убран."
 }
