@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.3",
-  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-2.3.apk",
-  "sha256": "40f9d9a78151e349d94a8f4a93fb7c48a73bac098c8ef435b51c601513421e19",
-  "notes": "Исправлены ошибки: капот всегда засчитывает заказ, сила ботов меняется сразу, перед выходом из онлайн-комнаты игра спрашивает подтверждение, чат листается к новым сообщениям. В онлайне в шторке значок «Идёт игра» — связь не рвётся при погасшем экране."
+  "versionCode": 9,
+  "versionName": "2.4",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-2.4.apk",
+  "sha256": "aa5a32965f5ef2fccfaff967483f5df6853251a6b6119ddbfa641ab29dd6b006",
+  "notes": "В онлайне «Следующую раздачу» начинают по очереди — тот, кто сдаёт. Плюс исправления 2.3: капот, сила ботов, подтверждение выхода из комнаты, чат, значок «Идёт игра» в шторке."
 }
