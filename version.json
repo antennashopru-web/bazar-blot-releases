@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "2.2",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-2.2.apk",
+  "sha256": "649b041823e1b304bfb24b7024622ae77ef7a49550c0cd7b6f02d11cbbdafafe",
+  "notes": "Автообновление: приложение само сообщает о новой версии и ставит её."
+}
