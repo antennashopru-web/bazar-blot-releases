@@ -2,7 +2,7 @@
 
 Здесь лежат готовые версии Android-приложения «Базар блот». Приложение (с версии 2.2) при запуске читает `version.json` и, если там версия новее, предлагает скачать и установить её.
 
-**Скачать последнюю версию:** [BazarBlot-3.0.apk](https://github.com/antennashopru-web/bazar-blot-releases/raw/main/BazarBlot-3.0.apk)
+**Скачать последнюю версию:** [BazarBlot-3.1.apk](https://github.com/antennashopru-web/bazar-blot-releases/raw/main/BazarBlot-3.1.apk)
 
 Все версии подписаны одним ключом: Android установит обновление только поверх приложения с той же подписью.
 

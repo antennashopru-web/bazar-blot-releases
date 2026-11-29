@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "3.0",
-  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.0.apk",
-  "sha256": "0a7db64c94ed2598faf86e3eb4e399554e13f852ad5e8e803d825b6c485494ca",
-  "notes": "Новый вид: горизонтальный стол, новые карты и лица, голос заявок. Удобнее панель заказа, исправлены мелкие недочёты кнопок."
+  "versionCode": 12,
+  "versionName": "3.1",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.1.apk",
+  "sha256": "d68a66e6d65a52839d582818c0813821ea4d4c5044ad2c609031e3762b839b2a",
+  "notes": "Ничего больше не налезает друг на друга: панель заказа компактнее и не закрывает карты, облачка и подсказки на своих местах, удобно с крупным шрифтом и на маленьких экранах. Исправлены мелкие недочёты кнопок."
 }
