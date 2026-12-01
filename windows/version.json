@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "3.4",
-  "apk": "https://github.com/antennashopru-web/bazar-blot-releases/raw/main/windows/BazarBlot-3.4-Windows.zip",
-  "sha256": "f1ee02518517c669f49611a98c3de4b21293c68f42380065bdd836fa67feb32a",
-  "notes": "Исправлена контра: после контры заказ больше нельзя перебить, можно только реконтра или пас. Раньше бот мог перебить заказ, и контра пропадала."
+  "versionCode": 16,
+  "versionName": "3.5",
+  "apk": "https://github.com/antennashopru-web/bazar-blot-releases/raw/main/windows/BazarBlot-3.5-Windows.zip",
+  "sha256": "7501eadd4cd1dd5c79a19dd09035eb50e6b53f3f58af0bba059133038fcc0567",
+  "notes": "Боты говорят по делу: радуется только та команда, которой повезло, а проигравшие злятся и ругают своего напарника (по имени). Ответы в чате и на тычок зависят от счёта, Ануш ведёт себя как ваш напарник."
 }
