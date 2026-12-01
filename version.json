@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "3.3",
-  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.3.apk",
-  "sha256": "81aa97184cd18a1e593804ec46ed6dc25913d628e3a69b2edddc1e04b2b24561",
-  "notes": "Боты ожили: злятся, радуются, ворчат на партнёра и подкалывают соперников (в меню «Характер ботов»: молчат, вежливые или дерзкие). Ткните в аватар бота — огрызнётся. Чат теперь есть и в игре с ботами. Партнёр поддерживает заказ по раундам."
+  "versionCode": 15,
+  "versionName": "3.4",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.4.apk",
+  "sha256": "3dc0932d89c18250a9dd82b7af006caf0292ba729439dc2ccbe570c2ad2e11bf",
+  "notes": "Исправлена контра: после контры заказ больше нельзя перебить, можно только реконтра или пас. Раньше бот мог перебить заказ, и контра пропадала."
 }
