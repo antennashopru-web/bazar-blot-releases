@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "3.1",
-  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.1.apk",
-  "sha256": "d68a66e6d65a52839d582818c0813821ea4d4c5044ad2c609031e3762b839b2a",
-  "notes": "Ничего больше не налезает друг на друга: панель заказа компактнее и не закрывает карты, облачка и подсказки на своих местах, удобно с крупным шрифтом и на маленьких экранах. Исправлены мелкие недочёты кнопок."
+  "versionCode": 14,
+  "versionName": "3.3",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.3.apk",
+  "sha256": "81aa97184cd18a1e593804ec46ed6dc25913d628e3a69b2edddc1e04b2b24561",
+  "notes": "Боты ожили: злятся, радуются, ворчат на партнёра и подкалывают соперников (в меню «Характер ботов»: молчат, вежливые или дерзкие). Ткните в аватар бота — огрызнётся. Чат теперь есть и в игре с ботами. Партнёр поддерживает заказ по раундам."
 }
