@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "3.5",
-  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.5.apk",
-  "sha256": "851d0b6bb0e7cfc8113bf2fee95586e34a5debab3260af1cccf9233b4039bd94",
-  "notes": "Боты говорят по делу: радуется только та команда, которой повезло, а проигравшие злятся и ругают своего напарника (по имени). Ответы в чате и на тычок зависят от счёта, Ануш ведёт себя как ваш напарник."
+  "versionCode": 17,
+  "versionName": "3.6",
+  "apk": "https://raw.githubusercontent.com/antennashopru-web/bazar-blot-releases/main/BazarBlot-3.6.apk",
+  "sha256": "7b057b8ec4af884cbe8ef9301f7e6119719be9649f4c2aa8509a4a91b3f0b2b6",
+  "notes": "Новогоднее оформление: падает снег, на столе гирлянда с шарами, у игроков шапки Деда Мороза. Выключается в меню переключателем «Новогоднее оформление»; после 20 января пропадает само."
 }
